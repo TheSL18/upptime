@@ -212,13 +212,13 @@
     "url": "$CB_AMERICA_WEB",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "cbs-america",
-    "status": "up",
+    "status": "down",
     "uptime": "98.42%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "88.94%",
+    "uptimeMonth": "88.93%",
     "uptimeYear": "98.57%",
-    "time": 436,
+    "time": 412,
     "timeDay": 90,
     "timeWeek": 189,
     "timeMonth": 228,
@@ -233,7 +233,8 @@
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
-      "2026-12-17": 66
+      "2026-12-17": 66,
+      "2027-01-02": 0
     }
   }
 ]
